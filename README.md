@@ -58,6 +58,7 @@ utils/      # request wrapper (token injection, errors), env config, storage
 1. Open the project in **HBuilderX**.
 2. Run → Mini Program → WeChat DevTools.
 3. The API base URL is set in `utils/dev.env.js` and `utils/prod.env.js`.
+4. The WeChat AppID has been replaced with `touristappid`. Put your own AppID in `manifest.json` and `project.config.json` to run it on a real device.
 
 ## What I focused on
 
