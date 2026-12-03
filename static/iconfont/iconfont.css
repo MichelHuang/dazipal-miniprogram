@@ -1,0 +1,60 @@
+@font-face {
+  font-family: "iconfont"; /* Project id 5068394 */
+  src: url('~@/static/iconfont/iconfont.woff2?t=1764561163543') format('woff2'),
+       url('~@/static/iconfont/iconfont.woff?t=1764561163543') format('woff'),
+       url('~@/static/iconfont/iconfont.ttf?t=1764561163543') format('truetype'),
+       url('~@/static/iconfont/iconfont.svg?t=1764561163543#iconfont') format('svg');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-kongkongruye:before {
+  content: "\e619";
+}
+
+.icon-icontouxiang:before {
+  content: "\e679";
+}
+
+.icon-arrow_fasong_send:before {
+  content: "\e8c8";
+}
+
+.icon-nan:before {
+  content: "\e609";
+}
+
+.icon-nv:before {
+  content: "\e603";
+}
+
+.icon-fanhui:before {
+  content: "\eb44";
+}
+
+.icon-rili:before {
+  content: "\e630";
+}
+
+.icon-jinru:before {
+  content: "\e678";
+}
+
+.icon-wendang:before {
+  content: "\e6cb";
+}
+
+.icon-tongzhi:before {
+  content: "\e650";
+}
+
+.icon-mima:before {
+  content: "\e699";
+}
+
