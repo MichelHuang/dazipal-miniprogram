@@ -1,10 +1,23 @@
 # DAZIPAL – Activity Partner Finder (WeChat Mini Program)
 
-DAZIPAL (搭子派) is a social WeChat Mini Program for finding a *dazi* (搭子): a partner for a shared activity such as travel, food, sports or hobbies. Users post what they want to do, where and when. Others browse by interest or region, save posts and start a one-to-one chat.
+DAZIPAL (搭子派) is a social WeChat Mini Program for Chinese-speaking travellers and residents in **South Korea**. It helps them find a *dazi* (搭子): a partner for a shared activity such as a café visit, K-Pop concerts, photo walks, hiking, shared rooms or car rides, or meals. Users post what they want to do, where and when. Others browse by interest or by area (Myeongdong, Hongdae, Gangnam, …), save posts and start a one-to-one chat.
+
+**My role:** lead front-end developer.
 
 **Stack:** uni-app (Vue) · Vuex · Vant Weapp · WeChat login (phone number) · REST API
 
 > This is a production Mini Program. The back end is a separate service and is not part of this repository.
+
+<p align="center">
+  <img src="screenshots/01-home.png" width="200" alt="Home – categories and popular areas" />
+  <img src="screenshots/02-explore.png" width="200" alt="Partner explore feed" />
+  <img src="screenshots/03-filter.png" width="200" alt="Filter by interest, location, month" />
+</p>
+<p align="center">
+  <img src="screenshots/04-detail.png" width="200" alt="Post detail" />
+  <img src="screenshots/05-post.png" width="200" alt="Create a post" />
+  <img src="screenshots/06-profile.png" width="200" alt="Profile with MBTI" />
+</p>
 
 ## Features
 
@@ -23,7 +36,7 @@ DAZIPAL (搭子派) is a social WeChat Mini Program for finding a *dazi* (搭子
 
 **Account**
 - **One-tap WeChat login** with `open-type="getPhoneNumber"` and `wx.login`, plus SMS login as a fallback.
-- Profile, avatar upload, password change, message notifications, privacy policy and terms pages.
+- Profile with an MBTI picker, avatar upload, password change, message notifications, privacy policy and terms pages.
 - An admin role can create, edit or delete any post, using the admin endpoints.
 
 ## Project structure
