@@ -150,7 +150,6 @@
         this.formData.gender = userInfo.gender
         this.formData.mbti = userInfo.mbti
         // const { data } s= await getUser()
-        // console.log('data', getUserInfo());
       },
       goBack() {
         uni.navigateBack();

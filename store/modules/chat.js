@@ -76,10 +76,8 @@ const actions = {
    */
   handleAppVisibilityChange({ dispatch }, status) {
     if (status === 'show') {
-      console.log('App 回到前台，尝试重启轮询');
       dispatch('startMessagePolling');
     } else {
-      console.log('App 切到后台，停止轮询');
       dispatch('stopMessagePolling');
     }
   }

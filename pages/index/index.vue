@@ -99,10 +99,8 @@
         query.select('.custom-tab-bar') // 子组件真实根节点
           .boundingClientRect(rect => {
             if (rect) {
-              // console.log('TabBar 高度 =', rect.height);
               this.tabBarHeightPx = rect.height;
             } else {
-              // console.log('未获取到高度');
             }
           })
           .exec();

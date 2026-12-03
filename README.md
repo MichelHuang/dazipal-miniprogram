@@ -7,6 +7,7 @@ DAZIPAL (搭子派) is a social WeChat Mini Program for Chinese-speaking travell
 **Stack:** uni-app (Vue) · Vuex · Vant Weapp · WeChat login (phone number) · REST API
 
 > This is a production Mini Program. The back end is a separate service and is not part of this repository.
+> Original development: November 2025 – February 2026, 63 commits in a private repository. It was moved here with a fresh history.
 
 <p align="center">
   <img src="screenshots/01-home.png" width="200" alt="Home – categories and popular areas" />

@@ -127,7 +127,6 @@
           // 🚀 核心修改：添加一个时间戳或随机数作为查询参数，强制浏览器或小程序重新加载图片
           const noCacheUrl = `${base_url}?t=${Date.now()}`;
           this.avatarUrl = noCacheUrl;
-          // console.log('新头像URL (带时间戳):', this.avatarUrl);
         } else {
           this.avatarUrl = '';
         }
@@ -213,7 +212,6 @@
             success: (res) => {
               if (res.confirm) {
                 // 用户点击了“继续删除”（确认）
-                // console.log('用户点击了确认，准备执行账号删除逻辑...');
                 uni.login({
                   provider: 'weixin',
                   success: async (res) => {
@@ -246,7 +244,6 @@
 
               } else if (res.cancel) {
                 // 用户点击了“取消”
-                console.log('用户点击了取消，操作终止。');
               }
             },
             fail: (err) => {

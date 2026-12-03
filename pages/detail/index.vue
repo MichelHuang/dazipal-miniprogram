@@ -279,7 +279,6 @@
       }
     },
     onLoad(options) {
-      // console.log('options', options)
       this.title = options.title || '搭子探索'
       this.type = options.type
       this.getInitLogoHeight() // 自适应导航栏logo高度
@@ -292,7 +291,6 @@
     watch: {
       type: {
         handler(newVal) {
-          // console.log(newVal);
         },
         deep: true,
         immediate: true
@@ -395,7 +393,6 @@
             }));
 
           this.bannerList = processedBanners;
-          // console.log('Processed Banners:', processedBanners.length);
         } catch (error) {
           // console.error('获取 Banner 列表失败', error);
         }
@@ -444,7 +441,6 @@
           }
         });
 
-        // console.log('📦 getPushList 请求参数:', requestParams);
 
         try {
           // 4. 发起接口调用
@@ -626,7 +622,6 @@
         // 7. 存储最终的查询参数
         this.filterParams = params;
 
-        // console.log('✅ 最终查询参数 (不含分页):', this.filterParams);
 
         // 8. 重置分页并执行搜索
         this.currentPage = 1;

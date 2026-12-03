@@ -406,7 +406,6 @@
             // 如果此时全量列表还没加载完，可能找不到，建议在 onShow 或 onLoad 确保 fetchAdminUserList 已执行
             // 或者这里做一个兜底查找
             const user = this.allAdminUsers.find(u => u.id == this.ownerId);
-            // console.log('user', user);
             if (user) {
               this.searchKeyword = user.nickname;
             } else {
@@ -654,7 +653,6 @@
       bindDateChange(e) {
         // 格式化日期为图片中的 28/04/2025 格式 (可选，picker返回的是 YYYY-MM-DD)
         const dateParts = e.detail.value.split('-'); // e.detail.value = "2025-04-28"
-        // console.log('dateParts', dateParts);
         this.date = `${dateParts[1]}/${dateParts[2]}/${dateParts[0]}`;
       },
 
@@ -691,7 +689,6 @@
                   title: '图片上传成功',
                   icon: 'success'
                 });
-                // console.log('保存后的永久路径:', this.imageUrl);
               },
               fail: (err) => {
                 console.error('保存文件失败', err);
@@ -705,7 +702,6 @@
             });
           },
           fail: (err) => {
-            console.log('取消选择或失败', err);
           }
         });
       }

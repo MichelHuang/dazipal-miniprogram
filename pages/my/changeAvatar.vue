@@ -177,7 +177,6 @@
         uni.showLoading({
           title: '更新中...'
         });
-        console.log('提交用户信息更新:', this.userInfo);
 
         setTimeout(() => {
           uni.hideLoading();

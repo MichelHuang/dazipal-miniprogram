@@ -250,7 +250,6 @@
             // 将 pushTime 秒级时间戳转换为日期字符串
             const pushDate = detail.pushTime ? new Date(detail.pushTime * 1000).toLocaleDateString() : '时间未知';
             this.tags = decodeInterests(detail.interests)
-            // console.log('tags', this.tags);
             this.bannerDetail = {
               title: detail.pushTitle || '无标题活动',
               // 示例图片上的日期格式是“2025年12月31日”

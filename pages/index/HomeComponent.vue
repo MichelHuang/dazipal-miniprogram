@@ -363,7 +363,6 @@
     // computed: {
     //   isLoggedIn() {
     //     setTimeout(() => {
-    //       console.log(getToken());
     //       return getToken()
     //     }, 1000)
     //   }
@@ -461,7 +460,6 @@
             }));
 
           this.bannerList = processedBanners;
-          // console.log('Processed Banners:', processedBanners.length);
         } catch (error) {
           // console.error('获取 Banner 列表失败', error);
         } finally {
@@ -534,7 +532,6 @@
             const isTooFew = isInitialLoad && this.posts.length < 3;
             const isEmpty = processedPosts.length === 0;
             if ((isEmpty || isTooFew) && !this.isNoMore) {
-              console.log(`数据量不足(${this.posts.length}条)，自动请求下一页...`);
               this.isLoading = false; // 释放锁
               // 注意：此处递归调用时 isInitialLoad 必须设为 false，否则会死循环清空数据
               return await this.getPushList(false);

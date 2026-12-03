@@ -171,7 +171,6 @@
     onLoad(options) {
       this.getInitLogoHeight();
       const userInfo = getUserInfo();
-      // console.log('globalData', this.globalData);
       if (userInfo && userInfo.id) {
         this.currentUserId = userInfo.id;
         // 假设 userInfo.avatarPath 存储了用户的头像路径
@@ -405,7 +404,6 @@
         }
       },
       onImageLoad(msgId) {
-        // console.log('图片加载完成，msgId:', msgId, 'imageLoadCounter:', this.imageLoadCounter, 'initialScrollPending:', this.initialScrollPending);
 
         // 1. 处理首次加载/轮询拉取多张图片时的滚动
         if (this.initialScrollPending && this.imageLoadCounter > 0) {
@@ -416,7 +414,6 @@
 
             // 延迟一小段时间，确保布局引擎更新高度
             // setTimeout(() => {
-            //   console.log('首次加载/轮询图片全部加载完成，执行滚动');
             //   this.scrollToBottom();
             // }, 50);
           }
@@ -445,7 +442,6 @@
           this.imageLoadCounter--;
           if (this.imageLoadCounter === 0) {
             // setTimeout(() => {
-            //   console.log('边缘情况：图片加载完成，执行滚动');
             //   this.debounceScrollToBottom();
             // }, 50);
           }
@@ -582,11 +578,9 @@
           sizeType: ['compressed'],
           sourceType: ['album', 'camera'],
           success: (res) => {
-            // console.log('res', res);
             this.previewImage = res.tempFilePaths[0];
           },
           fail: (err) => {
-            console.log('选择图片失败', err);
           }
         });
       },
@@ -607,7 +601,6 @@
 
         // 1. 本地 UI 立即显示 (使用本地路径作为 content)
         this.addMessageToUI('image', this.previewImage, true, this.uploadMessage.trim());
-        // console.log('chatId', this.chatId);
         try {
           // 2. 调用接口：/chat/msg/add/image (使用 uni.uploadFile)
           // 假设 BASE_URL 是 'https://api.dazipal.cn/dazipal'
@@ -651,7 +644,6 @@
 
             // 检查业务 code (假设成功 code 是 200)
             if (responseData.code === 200) {
-              // console.log('图片发送成功', responseData.data);
               // 可以在这里处理成功后的消息数据 responseData.data.id 等
               uni.showToast({
                 title: '图片发送成功',

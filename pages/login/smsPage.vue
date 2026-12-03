@@ -184,7 +184,6 @@
         }
         
         // 1. 调用发送验证码 API
-        console.log(`发送验证码到 +${this.countryCode.value} ${this.phoneNumber}...`);
         uni.showToast({
           title: '验证码已发送',
           icon: 'success'
@@ -246,7 +245,6 @@
 
       // 统一的登录执行方法 (此处为 Demo)
       executeLogin() {
-        console.log('执行真正的登录 API 调用...');
         uni.showToast({
           title: '登录成功 (Demo)',
           icon: 'success'

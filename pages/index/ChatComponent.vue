@@ -153,7 +153,6 @@
         // 开启前先清除老的，防止重复
         this.stopPolling();
         this.pollingTimer = setInterval(() => {
-          // console.log('正在获取最新消息列表...');
           this.getChatList();
         }, 4500);
       },
@@ -287,7 +286,6 @@
             })
             // 过滤掉在映射中返回 null 的项
             .filter(item => item !== null);
-          // console.log('processedChatList', processedChatList)
           // 2. 更新 chatList
           this.chatList = processedChatList;
         } catch (error) {
@@ -322,7 +320,6 @@
         return IMAGE_EXTENSIONS.some(ext => lowerCaseContent.endsWith(ext));
       },
       uptoChat(item) {
-        // console.log('item', item)
         uni.navigateTo({
           url: `/pages/chat/index?id=${item.id}`
         })

@@ -55,13 +55,11 @@
 
       // 2. 监听 App 切回到前台
       uni.onAppShow(() => {
-        console.log('App 回到前台，重启消息轮询');
         this.startMessagePolling();
       });
 
       // 3. 监听 App 切到后台（隐藏/锁屏）
       uni.onAppHide(() => {
-        console.log('App 切到后台，停止消息轮询');
         this.stopMessagePolling();
       });
     },

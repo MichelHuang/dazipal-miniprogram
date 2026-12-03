@@ -12,7 +12,6 @@ export function cache(key, value, seconds) {
     // 获取缓存值，并按照"|"分割成数组
     const val = uni.getStorageSync(key)
     const tmp = val.split('|')
-    console.log('val', val)
     // 如果数组的第二个元素不存在或者小于等于当前时间戳，表示缓存已过期，删除缓存并返回空字符串
     if (!tmp[1] || timestamp >= parseInt(tmp[1])) {
       uni.removeStorageSync(key)
@@ -30,7 +29,6 @@ export function cache(key, value, seconds) {
     const expire = seconds ? timestamp + seconds * 1000 : timestamp + 72 * 60 * 60 * 1000
     // 将缓存值和过期时间戳用"|"连接成一个字符串，并存入缓存
     value = `${value}|${expire}`
-    // console.log('value', value)
     uni.setStorageSync(key, value)
   }
 }
@@ -98,7 +96,6 @@ export function getPushTimeInSeconds(dateStr, timeStr) {
   // 组合完整的日期时间字符串 (YYYY-MM-DDTHH:mm:ss 格式)
   const fullDateTimeString = `${standardDateStr}T${time24H}:00:00`
   
-  console.log('尝试解析的日期时间字符串:', fullDateTimeString)
 
   // 转换为 Date 对象并获取时间戳
   const dateObject = new Date(fullDateTimeString)
@@ -288,7 +285,6 @@ export function checkLogin(callback) {
           uni.navigateTo({ url: '/pages/login/index' })
         } else if (res.cancel) {
           // 用户点击了取消，可以根据需要处理
-          console.log('用户取消登录')
         }
       }
     })
